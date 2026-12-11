@@ -10,9 +10,6 @@
 
 ▶  How to contact me: [naoya.ishizaka.tech@gmail.com](mailto:naoya.ishizaka.tech@gmail.com)
 
-▶  Discover more about me [here](https://noah-profile.vercel.app/)!
-
-
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=noah-00&theme=dracula)
 
 ## 🛠 Tech Stack
