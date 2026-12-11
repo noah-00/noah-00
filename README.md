@@ -3,9 +3,9 @@
 </div>
 
 <div align="center">
-  <a href="https://noah-profile.vercel.app/en"><img src="assets/btn-portfolio.svg" width="340" alt="View my Portfolio" /></a><br />
-  <a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"><img src="assets/btn-linkedin.svg" width="340" alt="Connect on LinkedIn" /></a><br />
-  <a href="https://dev.to/noah-00"><img src="assets/btn-blog.svg" width="340" alt="Read my Blog" /></a>
+  <a href="https://noah-profile.vercel.app/en"><img src="assets/btn-portfolio.svg" width="260" alt="View my Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"><img src="assets/btn-linkedin.svg" width="260" alt="Connect on LinkedIn" /></a>
+  <a href="https://dev.to/noah-00"><img src="assets/btn-blog.svg" width="260" alt="Read my Blog" /></a>
 </div>
 
 ## 🧑‍💻 About Me
