@@ -2,7 +2,7 @@
     <h1>👋 Hi! I'm Naoya Ishizaka（石坂 直也）</h1>
 </div>
 
-<p align="center"><a href="https://noah-profile.vercel.app/en"><img src="assets/btn-portfolio.svg" width="33.3%" alt="View my Portfolio" /></a><a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"><img src="assets/btn-linkedin.svg" width="33.3%" alt="Connect on LinkedIn" /></a><a href="https://dev.to/noah-00"><img src="assets/btn-blog.svg" width="33.3%" alt="Read my Blog" /></a></p>
+<p align="center"><a href="https://noah-profile.vercel.app/en"><img src="assets/link-portfolio.svg" width="33.3%" alt="View my Portfolio" /></a><a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"><img src="assets/link-linkedin.svg" width="33.3%" alt="Connect on LinkedIn" /></a><a href="https://dev.to/noah-00"><img src="assets/link-blog.svg" width="33.3%" alt="Read my Blog" /></a></p>
 
 ## 🧑‍💻 About Me
 
