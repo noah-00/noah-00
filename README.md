@@ -16,9 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-▶  Frontend Developer with 5 years of experience specializing in TypeScript, React, and Next.js.
-
-▶  Originally from Japan 🇯🇵, now based in Vancouver, Canada 🇨🇦.
+▶  Product Engineer with 5+ years of experience specializing in TypeScript, React, Solid, and Node.js.
 
 ▶  How to contact me: [naoya.ishizaka.tech@gmail.com](mailto:naoya.ishizaka.tech@gmail.com)
 
