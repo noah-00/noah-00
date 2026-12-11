@@ -2,16 +2,10 @@
     <h1>👋 Hi! I'm Naoya Ishizaka </h1>
 </div>
 
-<div align='center'>
-    <a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/">
-        <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
-    <a href="https://noah-profile.vercel.app/en">
-        <img src="https://img.shields.io/badge/Portfolio-55A4A7?style=for-the-badge" alt="Portfolio Badge"/>
-    </a>
-    <a href="https://dev.to/noah-00">
-        <img src="https://img.shields.io/badge/Blog-4B3263?style=for-the-badge" alt="Blog Badge"/>
-    </a>
+<div align="center">
+  <a href="https://noah-profile.vercel.app/en"><img src="assets/btn-portfolio.svg" width="340" alt="View my Portfolio" /></a><br />
+  <a href="https://www.linkedin.com/in/naoya-ishizaka-a1898a292/"><img src="assets/btn-linkedin.svg" width="340" alt="Connect on LinkedIn" /></a><br />
+  <a href="https://dev.to/noah-00"><img src="assets/btn-blog.svg" width="340" alt="Read my Blog" /></a>
 </div>
 
 ## 🧑‍💻 About Me
