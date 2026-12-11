@@ -28,20 +28,20 @@
 ## 🛠 Tech Stack
 
 <!-- Language -->
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,nodejs,bun,py)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,nodejs,bun,py)
 
 
 <!-- Framework, Library -->
-![My Skills](https://skillicons.dev/icons?i=react,solidjs,nextjs,vue,nuxtjs,express,hono,fastapi,d3,tailwind,vitest)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=react,solidjs,nextjs,vue,nuxtjs,express,hono,fastapi,d3,tailwind,vitest)
 
 <!-- Database, ORM -->
-![My Skills](https://skillicons.dev/icons?i=postgres,prisma,drizzle,dynamodb,supabase)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=postgres,prisma,drizzle,dynamodb,supabase)
 
 <!-- OS, Infrastructure -->
-![My Skills](https://skillicons.dev/icons?i=aws,azure,vercel,openai,linux)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=aws,azure,vercel,chatgpt,linux)
 
 <!-- Dev Tool -->
-![My Skills](https://skillicons.dev/icons?i=docker,terraform,vscode,git,github,githubactions,graphql,figma)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=docker,terraform,vscode,git,github,githubactions,graphql,figma)
 
 ## 👑 Certification
 
