@@ -28,17 +28,20 @@
 ## 🛠 Tech Stack
 
 <!-- Language -->
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,nodejs,py)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,nodejs,bun,py)
 
 
 <!-- Framework, Library -->
-![My Skills](https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,express,fastapi,d3,redux,tailwind,vuetify,vitest)
+![My Skills](https://skillicons.dev/icons?i=react,solidjs,nextjs,vue,nuxtjs,express,hono,fastapi,d3,tailwind,vitest)
+
+<!-- Database, ORM -->
+![My Skills](https://skillicons.dev/icons?i=postgres,prisma,drizzle,dynamodb,supabase)
 
 <!-- OS, Infrastructure -->
-![My Skills](https://skillicons.dev/icons?i=aws,linux)
+![My Skills](https://skillicons.dev/icons?i=aws,azure,vercel,openai,linux)
 
 <!-- Dev Tool -->
-![My Skills](https://skillicons.dev/icons?i=docker,terraform,vscode,git,github,githubactions,graphql)
+![My Skills](https://skillicons.dev/icons?i=docker,terraform,vscode,git,github,githubactions,graphql,figma)
 
 ## 👑 Certification
 
