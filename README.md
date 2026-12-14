@@ -11,20 +11,19 @@
 ## 🛠 Tech Stack
 
 <!-- Language -->
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,nodejs,bun,py)
-
+![Languages](assets/tech-languages.svg)
 
 <!-- Framework, Library -->
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=react,solidjs,nextjs,vue,nuxtjs,express,hono,fastapi,d3,tailwind,vitest)
+![Frameworks and libraries](assets/tech-frameworks.svg)
 
 <!-- Database, ORM -->
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=postgres,prisma,drizzle,dynamodb,supabase)
+![Databases and ORMs](assets/tech-databases.svg)
 
 <!-- OS, Infrastructure -->
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=aws,azure,vercel,chatgpt,linux)
+![Infrastructure](assets/tech-infrastructure.svg)
 
 <!-- Dev Tool -->
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=docker,terraform,vscode,git,github,githubactions,graphql,figma)
+![Developer tools](assets/tech-tools.svg)
 
 ## 👑 Certification
 
