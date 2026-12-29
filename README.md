@@ -1,12 +1,6 @@
-<div id="header" align="center">
-    <h1>👋 Hi! I'm Naoya Ishizaka（石坂 直也）</h1>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Naoya Ishizaka (石坂 直也) — Product Engineer. 5+ years building web products in Japan and Canada." /></picture>
 
-▶  Product Engineer with 5+ years of experience building web products in Japan and Canada with TypeScript, React, Solid, and Node.js.
-
-▶  How to contact me: [naoya.ishizaka.tech@gmail.com](mailto:naoya.ishizaka.tech@gmail.com)
-
-<p align="center"><a href="https://noah-profile.vercel.app/en"><img src="assets/button-portfolio.svg" width="281" alt="View my Portfolio" /></a><a href="https://www.linkedin.com/in/naoya-ishizaka/"><img src="assets/button-linkedin.svg" width="281" alt="Connect on LinkedIn" /></a><a href="https://dev.to/noah-00"><img src="assets/button-blog.svg" width="281" alt="Read my Blog" /></a></p>
+<p align="center"><a href="https://noah-profile.vercel.app/en"><img src="assets/button-portfolio.svg" width="211" alt="View my Portfolio" /></a><a href="https://www.linkedin.com/in/naoya-ishizaka/"><img src="assets/button-linkedin.svg" width="211" alt="Connect on LinkedIn" /></a><a href="https://dev.to/noah-00"><img src="assets/button-blog.svg" width="211" alt="Read my Blog" /></a><a href="mailto:naoya.ishizaka.tech@gmail.com"><img src="assets/button-email.svg" width="211" alt="Email naoya.ishizaka.tech@gmail.com" /></a></p>
 
 ## 🛠 Tech Stack
 
